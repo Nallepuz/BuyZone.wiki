@@ -6,9 +6,9 @@ En esta wiki vamos a poder acceder a la información del proyecto que ha sido es
 
 
 ## Páginas principales
-- [Introducción](Introduccion)
-- [Guía de instalación](Guia-de-instalacion)
-- [Uso del proyecto](Uso)
-- [Contribuciones](Contribuciones)
-- [Preguntas frecuentes (FAQ)](FAQ)
+- [1.Introducción](Introduccion)
+- [2.Guía de instalación](Guia-de-instalacion)
+- [3.Uso del proyecto](Uso)
+- [4.Contribuciones](Contribuciones)
+- [5.Preguntas frecuentes (FAQ)](FAQ)
 
